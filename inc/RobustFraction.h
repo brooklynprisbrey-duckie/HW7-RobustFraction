@@ -25,7 +25,7 @@ class Fraction {
     }
 
     public:
-        Fraction();
+        Fraction() {};
 
         Fraction(int numerator, int denominator) {
             this->numerator = numerator;

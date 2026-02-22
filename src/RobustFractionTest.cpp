@@ -7,7 +7,7 @@
 using namespace std;
 
 // Helper function for checking test results
-template <typename T>
+//template <typename T> Breaks all checkTests?
 bool checkTest(int testNum, int& correct, string whatItShouldBe, string whatItIs) {
     if (whatItShouldBe == whatItIs) {
         correct++;
