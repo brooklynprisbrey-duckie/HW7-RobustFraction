@@ -7,7 +7,7 @@
 using namespace std;
 
 // Helper function for checking test results
-//template <typename T>
+template <typename T>
 bool checkTest(int testNum, int& correct, string whatItShouldBe, string whatItIs) {
     if (whatItShouldBe == whatItIs) {
         correct++;
@@ -22,9 +22,10 @@ bool checkTest(int testNum, int& correct, string whatItShouldBe, string whatItIs
 }
 
 // Convert Fraction to string
-string fractionToString(Fraction& f) {//why is const causing trouble?
+string fractionToString(const Fraction& f) {//why is const causing trouble?
     ostringstream oss;
-    oss << f;
+    Fraction work = f;
+    oss << work;    //gets it to work while keeping const.
     return oss.str();
 }
 
