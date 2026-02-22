@@ -22,7 +22,7 @@ bool checkTest(int testNum, int& correct, string whatItShouldBe, string whatItIs
 }
 
 // Convert Fraction to string
-string fractionToString(const Fraction& f) {
+string fractionToString(Fraction& f) {//why is const causing trouble?
     ostringstream oss;
     oss << f;
     return oss.str();
