@@ -38,8 +38,8 @@ class Fraction {
             return out;
         }
         else if (fraction.numerator >= fraction.denominator) {
-            int integer = fraction.numerator % fraction.denominator;
-            fraction.numerator = fraction.numerator - fraction.denominator;
+            int integer = fraction.numerator / fraction.denominator;
+            fraction.numerator = fraction.numerator % fraction.denominator;
             out << integer << " and " << fraction.numerator << '/' << fraction.denominator;
             return out;
         }
@@ -50,9 +50,9 @@ class Fraction {
     }
 
     friend istream& operator>>(istream& in, Fraction& fraction) {
-        cout << "Enter a fraction, n/d. Begin with numerator: ";
+        cout << "Enter a fraction, n/d";
         in >> fraction.numerator;
-        cout << endl << "Now the denominator: ";
+        in.ignore();
         in >> fraction.denominator;
         if (fraction.denominator == 0) {
             cout << endl << "The denominator can't be a zero. Setting it to 1";
