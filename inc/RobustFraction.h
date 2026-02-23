@@ -50,7 +50,7 @@ class Fraction {
     }
 
     friend istream& operator>>(istream& in, Fraction& fraction) {
-        cout << "Enter a fraction, n/d";
+        cout << "Enter a fraction, n/d: ";
         in >> fraction.numerator;
         in.ignore();
         in >> fraction.denominator;
